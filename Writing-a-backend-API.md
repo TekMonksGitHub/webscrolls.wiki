@@ -15,7 +15,7 @@ exports.doService = async function(jsonReq) {
 
 The input and output to the API are parsed Javascript objects, not JSON text. `jsonReq` is a Javascript object which contains the parsed incoming JSON object and it is expected that the `doService` function will return back a response Javascript object, which will be returned as the result.
 
-It is customary to return a status variable inside the response object, called `result` which is true if the API call succeeded and false otherwise. 
+It is customary to return a status variable inside the response object, called `result` which is `true` if the API call succeeded and `false` otherwise. 
 
 Example of an API which reads the directory listing for a given path inside the CMS root of Webscrolls
 
