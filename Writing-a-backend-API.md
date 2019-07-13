@@ -41,7 +41,7 @@ const validateRequest = jsonReq => (jsonReq && jsonReq.q);
 The global variables LOG and CONSTANTS are available to every API. These are defined on their own pages. 
 
 ## Registering the API
-Once the API has been coded it should be registered in the apiregistry.json file so that the framework is aware of it, and how it can be called.
+Once the API has been coded it should be registered in the `apiregistry.json` file so that the framework is aware of it, and how it can be called.
 
 The path to the API registry file is `backend/apps/<your app name>/conf/apiregistry.json`. This file is read by the framework when routing API calls.
 
@@ -56,6 +56,9 @@ An example `apiregistry.json` file is documented below
     "/apps/webscrolls/getTrades" : "/services/getTrades.js?encrypted=true&get=false&key=fjkw79842ufn4289udej2348"
 }
 ```
+
+## HTTP Methods - GET or POST
+Currently, the APIs can support `HTTP GET` or `POST` methods. If the `get` is set to true, then it is treated as a `GET` API, else a `POST` API.
 
 ## API Encryption and Keys
 If encryption is used, then the JSON payload of the API request and response are sent encrypted. The encryption algorithm and keys are defined in the file `backend/apps/server/conf/crypt.json`. The server will automatically decrypt the incoming message and encrypt the response using the settings and keys defined in the `crypt.json` file, if `encrypt` is set to `true`.
