@@ -5,9 +5,13 @@ Backend APIs are written in Javascript and saved to the following path
 
 The template for a new API is documented below
 
-`exports.doService = async function(jsonReq) {`
-    `//... <your code goes here> ...`
-`}`
+```
+exports.doService = async function(jsonReq) {
+
+    //... <your code goes here> ...
+
+}
+```
 
 The input and output to the API are parsed Javascript objects, not JSON text. `jsonReq` is a Javascript object which contains the parsed incoming JSON object and it is expected that the `doService` function will return back a response Javascript object, which will be returned as the result.
 
