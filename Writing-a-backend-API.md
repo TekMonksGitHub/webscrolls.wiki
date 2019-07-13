@@ -60,7 +60,15 @@ An example `apiregistry.json` file is documented below
 ## API Encryption and Keys
 If encryption is used, then the JSON payload of the API request and response are sent encrypted. The encryption algorithm and keys are defined in the file `backend/apps/server/conf/crypt.json`. The server will automatically decrypt the incoming message and encrypt the response using the settings and keys defined in the `crypt.json` file, if `encrypt` is set to `true`.
 
+Default `backend/apps/server/conf/crypt.json` is illustrated below
+```
+{
+    "key":"21887als2141rwq294938jwkj3029rqsnj",
+    "crypt_algo":"aes-256-ctr"
+}
+```
+
 If API keys are defined, then the client calling the API must include a variable `org_monkshu_apikey` inside the incoming JSON request and set its value to the same key as the one defined inside the API registry. This key will be validated by the framework automatically if the API registry declares it. 
 
-## Supporting multiple clients organizations
+## Supporting multiple API clients from different organizations
 The same API can be exposed at different routing paths and different API keys for different clients in the API registry. 
