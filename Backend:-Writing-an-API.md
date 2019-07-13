@@ -38,7 +38,7 @@ const validateRequest = jsonReq => (jsonReq && jsonReq.q);
 ```
 
 ## LOG and CONSTANTS
-The global variables LOG and CONSTANTS are available to every API. These are defined on their own pages. 
+The global variables [LOG](https://github.com/TekMonksGitHub/webscrolls/wiki/Backend:-Logging) and [CONSTANTS](https://github.com/TekMonksGitHub/webscrolls/wiki/Backend:-Constants) are available to every API. These are defined on their own Wiki pages. 
 
 ## Registering the API
 Once the API has been coded it should be registered in the `apiregistry.json` file so that the framework is aware of it, and how it can be called.
