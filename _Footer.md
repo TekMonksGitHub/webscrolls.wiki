@@ -1,1 +1,1 @@
-<small>(C) TekMonks</small>
+(C) TekMonks
