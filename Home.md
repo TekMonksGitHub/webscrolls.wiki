@@ -28,7 +28,7 @@ WebScrolls is designed to be easy, responsive, up to date, and solid. WebScroll 
 WebScrolls is a single, unified, full-lifecycle framework for developing Enterprise Websites and Mobile Apps.
 
 ## Who uses it?
-Many fortune 100 companies that we can't name. 
+Many fortune 100 companies that we can't name due to NDAs and other contratual reasons.
 
 Also we eat our own dogfood, TekMonks.com is built using Web Scrolls.
 
